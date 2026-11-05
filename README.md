@@ -68,11 +68,11 @@ Also known as **Osilama** or **Osi** for short.
 **Featured Work**:
 
 - **[PushAI](https://pushai.vercel.app)** – PushAI stages your changes, writes meaningful **commit messages** with AI, and pushes.
+- **[Keltra](https://usekeltra.vercel.app)** – You know the bug: someone renames **hero.png** to **hero-2x.png**, the build passes, and the image 404s in production three days later. **Keltra makes that impossible**
 - **[Bitterms](https://bitterms.com)** – BitTerms solves the problem of Bitcoin education being **too technical and confusing for everyday people**.
 - **[PackMD](https://packmd.vercel.app)** – Convert any **GitHub repository** and **Web page** into structured text digest, ready to paste into ChatGPT, Claude, or any AI.
 - **[Bitcoin Design Adoption Network (BDAN)](https://bdan.design)** – BDAN trains African designers to create sovereign, human-centred Bitcoin experiences for the next wave of users through open, decentralized design.
 - **[Ekimedo Atelier](https://ekimedo.com)** – Ekimedo Atelier is a premium ecommerce platform focused on **bespoke fashion**, allowing customers to **browse collections, customize orders, schedule consultations, and purchase high-end fashion items online**.
-- **[Typest](https://thetypest.vercel.app)** – **Typed asset paths for modern frameworks**. Import every asset with **autocomplete** and confidence — **No broken paths, no string typos.**
 
   
 
