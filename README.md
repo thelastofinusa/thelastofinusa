@@ -97,12 +97,6 @@ Also known as **Osilama** or **Osi** for short.
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/share/1SQppoiKge/?mibextid=wwXIfr)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=2348128157510&text=Hi%2C%20Holiday.%20I%20got%20your%20contact%20from%20GitHub)
 
-**Support me**:
-
-[![Github Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-30363D?&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/thelastofinusa)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/thelastofinusa)
-[![PayPal](https://img.shields.io/badge/PayPal-003087?logo=paypal&logoColor=fff)](#)
-
 ----
 
 > Looking for badge options? Check out this [github repository](https://github.com/inttter/md-badges) for badges like mine.
